@@ -1,0 +1,21 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "mini_rag_app1",
+    "version": "1.0.0",
+    "description": ""
+  },
+  "servers": [
+    {
+      "url": ""
+    }
+  ],
+  "paths": {
+    "/": {
+      "get": {
+        "summary": "welcome_request",
+        "responses": {}
+      }
+    }
+  }
+}

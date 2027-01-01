@@ -1,0 +1,16 @@
+# Use this workspace to collaborate
+workspace:
+  id: 085b980d-b5e0-417e-8c7e-56897489db39
+
+localResources:
+  collections: []
+  specs:
+    - ../postman/specs/mini_rag_app1/mini_rag_app1.json
+
+# Each entry here maps a local resource to one or more corresponding objects in Postman Cloud
+
+cloudResources:
+  collections: {}
+resourceNameMappings:
+  specs:
+    - ../postman/specs/mini_rag_app1/mini_rag_app1.json: mini_rag_app1
