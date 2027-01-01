@@ -10,6 +10,9 @@ class Settings(BaseSettings):
     FILE_MAX_SIZE: int
     FILE_DEFAULT_CHUNK_SIZE: int
 
+    mongodb_url: str
+    mongodb_database: str
+
     class Config:
         env_file = ".env"
 
